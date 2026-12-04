@@ -3,7 +3,7 @@ package framework
 import (
 	"context"
 	"errors"
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 	"testing"
 )
 

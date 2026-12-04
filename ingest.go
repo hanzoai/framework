@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 )
 
 // ingest.go is the ONE in-process document-create path for first-party producers

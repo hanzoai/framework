@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 )
 
 // validate.go is the half of document validation that must READ tenant data:

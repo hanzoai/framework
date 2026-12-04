@@ -2,7 +2,7 @@ package framework
 
 import (
 	"context"
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 	"path/filepath"
 	"strings"
 	"testing"

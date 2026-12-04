@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 )
 
 // ops_test.go covers the ENGINE OPERATIONS — the layer that carries permission

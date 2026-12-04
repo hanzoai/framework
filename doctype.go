@@ -1,6 +1,6 @@
 package framework
 
-import "github.com/hanzoai/doctype"
+import "hanzo.ai/doctype"
 
 // doctype.go re-exports the value layer.
 //
