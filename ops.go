@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 )
 
 // ops.go is the engine's OPERATION set — the complete DocType surface, with no

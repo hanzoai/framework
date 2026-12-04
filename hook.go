@@ -2,7 +2,7 @@ package framework
 
 import (
 	"context"
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 	"sync"
 
 	luxlog "github.com/luxfi/log"

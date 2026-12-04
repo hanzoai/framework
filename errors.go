@@ -3,7 +3,7 @@ package framework
 import (
 	"errors"
 
-	"github.com/hanzoai/doctype"
+	"hanzo.ai/doctype"
 )
 
 // errors.go is the engine's failure vocabulary.

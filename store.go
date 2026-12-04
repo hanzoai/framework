@@ -16,8 +16,8 @@ import (
 	// mattn+SQLCipher, encrypted at rest; !cgo → pure-Go modernc). Importing
 	// modernc directly instead would double-register "sqlite" under CGO and
 	// panic at init. Blank import registers the driver.
-	"github.com/hanzoai/doctype"
-	_ "github.com/hanzoai/sqlite"
+	"hanzo.ai/doctype"
+	_ "hanzo.ai/sqlite"
 )
 
 // Store is the framework database. ONE SQLite file ({DataDir}/framework.db) holds
