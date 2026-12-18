@@ -29,7 +29,7 @@ import (
 	"os"
 	"path/filepath"
 
-	luxlog "github.com/luxfi/log"
+	luxlog "lux.network/log"
 )
 
 // OpenDBFunc opens the engine's SQLite database.

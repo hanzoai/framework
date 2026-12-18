@@ -8,7 +8,7 @@ import (
 	"testing"
 
 	_ "github.com/jackc/pgx/v5/stdlib"
-	luxlog "github.com/luxfi/log"
+	luxlog "lux.network/log"
 )
 
 // testDSN names a PostgreSQL server the suite runs against as well as SQLite: a postgres://

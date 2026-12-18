@@ -5,7 +5,7 @@ import (
 	"hanzo.ai/doctype"
 	"sync"
 
-	luxlog "github.com/luxfi/log"
+	luxlog "lux.network/log"
 )
 
 // Hooks — the DocType lifecycle extension contract.
