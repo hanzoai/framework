@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	luxlog "github.com/luxfi/log"
+	luxlog "lux.network/log"
 )
 
 // ingest_test.go proves the in-process document-create API (used by KB's connector
